@@ -1,0 +1,12 @@
+[Unit]
+Description= Resize data partition on first boot
+After=multi-user.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/resize-data.sh
+
+ExecStartPost=/bin/systemctl disable resizedata.Service
+
+[Install]
+WantedBy=multi-user.target

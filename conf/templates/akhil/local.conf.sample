@@ -1,0 +1,4 @@
+MACHINE ??= "raspberrypi3"
+DISTRO ?= "akhil"
+
+EXTRA_IMAGE_FEATURES += "debug-tweaks"
