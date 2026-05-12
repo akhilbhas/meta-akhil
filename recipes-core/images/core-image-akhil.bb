@@ -17,3 +17,4 @@ IMAGE_FSTYPES += "wic"
 
 WKS_FILE = "${TOPDIR}/../meta-raspberrypi/wic/sdimage-raspberrypi.wks"
 WKS_FILES = "${TOPDIR}/../meta-raspberrypi/wic/sdimage-raspberrypi.wks"
+IMAGE_INSTALL:append = " rng rng-test"
